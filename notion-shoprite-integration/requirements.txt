@@ -1,0 +1,7 @@
+notion-client==2.2.1
+playwright==1.40.0
+python-dotenv==1.0.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+rich==13.7.0
